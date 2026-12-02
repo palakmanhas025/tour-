@@ -28,11 +28,11 @@ const [destinations, setDestinations] = useState([])
       };
 
 
-   const handleDelete = async (id) => {
+    const handleDelete = async (id) => {
 
     const result = await Swal.fire({
         title: "Are you sure?",
-        text: "This destination will be moved to deleted records!",
+        text: "This category will be moved to deleted records!",
         icon: "warning",
         showCancelButton: true,
         confirmButtonColor: "#d33",
@@ -60,7 +60,7 @@ const [destinations, setDestinations] = useState([])
 
             Swal.fire({
                 title: "Error!",
-                text: error.response?.data?.message || "Unable to delete destination.",
+                text: error.response?.data?.message || "Unable to delete category.",
                 icon: "error"
             });
 
